@@ -1,0 +1,10 @@
+^C:\USERS\USER05\DESKTOP\FORM\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/user05/Desktop/Form -BC:/Users/user05/Desktop/Form/build --check-stamp-file C:/Users/user05/Desktop/Form/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

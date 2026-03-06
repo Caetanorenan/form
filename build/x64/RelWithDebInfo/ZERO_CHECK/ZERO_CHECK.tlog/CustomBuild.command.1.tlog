@@ -1,0 +1,10 @@
+^C:\USERS\USER05\DESKTOP\FORM\BUILD\CMAKEFILES\475FFEF5055C169B47DC4A62DE30A292\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/user05/Desktop/Form -BC:/Users/user05/Desktop/Form/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/user05/Desktop/Form/build/FORM.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
